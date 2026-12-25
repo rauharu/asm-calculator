@@ -11,7 +11,7 @@
 - No overflow checks (real programmers don't need them)
 - x86-64 Linux only (porting = rewriting, that's the point)
 
-## Build
+## Build & Run
 ```bash
 nasm -f elf64 calc.asm -o calc.o
 ld calc.o -o calc
