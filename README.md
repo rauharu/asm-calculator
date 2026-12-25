@@ -13,7 +13,7 @@
 
 ## Justification for a new project in assembly language
 - 1 000 stars - and I'll write a calculator in pure assembly language that knows the answers instead of calculating them.
-- This is a joke repo. It actually works, but it's a joke repo. If you need a real terminal, use MythShell.
+- This is a joke repo. It actually works, but it's a joke repo. If you need a real terminal, use [MythShell](https://t.me/MythShell).
 
 ## Build & Run
 ```bash
