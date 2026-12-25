@@ -13,6 +13,6 @@
 
 ## Build & Run
 ```bash
-nasm -f elf64 calc.asm -o calc.o
-ld calc.o -o calc
-./calc
+nasm -f elf64 calculator.asm -o calculator.o
+ld calculator.o -o calculator
+./calculator
